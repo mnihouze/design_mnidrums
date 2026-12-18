@@ -1,0 +1,45 @@
+{
+  "$schema": "./node_modules/@angular/cli/lib/config/schema.json",
+  "version": 1,
+  "cli": {
+    "packageManager": "npm",
+    "analytics": false
+  },
+  "newProjectRoot": "projects",
+  "projects": {
+    "design-mnidrums": {
+      "projectType": "library",
+      "root": "projects/design-mnidrums",
+      "sourceRoot": "projects/design-mnidrums",
+      "prefix": "mni",
+      "schematics": {
+        "@schematics/angular:component": {
+          "changeDetection": "Eager"
+        }
+      },
+      "architect": {
+        "build": {
+          "builder": "@angular/build:ng-packagr",
+          "options": {
+            "project": "projects/design-mnidrums/ng-package.json"
+          },
+          "configurations": {
+            "production": {
+              "tsConfig": "projects/design-mnidrums/tsconfig.lib.prod.json"
+            },
+            "development": {
+              "tsConfig": "projects/design-mnidrums/tsconfig.lib.json"
+            }
+          },
+          "defaultConfiguration": "production"
+        },
+        "test": {
+          "builder": "@angular/build:unit-test",
+          "options": {
+            "tsConfig": "projects/design-mnidrums/tsconfig.spec.json"
+          }
+        }
+      }
+    }
+  }
+}

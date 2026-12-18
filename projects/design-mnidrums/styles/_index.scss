@@ -1,0 +1,12 @@
+// MniDrums global styles. `@use '@mnihouze/design-mnidrums/styles';` in the
+// app's global stylesheet emits everything below, in this order.
+//
+// Each partial can also be used alone, e.g.
+// `@use '@mnihouze/design-mnidrums/styles/tokens';` (variables only), or every
+// partial but the Material theme when the app does not use Angular Material.
+@use 'material';
+@use 'tokens';
+@use 'base';
+@use 'kit';
+@use 'buttons';
+@use 'library';

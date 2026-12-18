@@ -1,0 +1,37 @@
+{
+  "name": "@mnihouze/design-mnidrums",
+  "version": "0.1.0",
+  "description": "MniDrums design library: theme styles, drum kit themes, presentational components and the core/MFE shell contract.",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/mnihouze/design_mnidrums.git"
+  },
+  "license": "UNLICENSED",
+  "publishConfig": {
+    "registry": "https://npm.pkg.github.com"
+  },
+  "peerDependencies": {
+    "@angular/common": "^22.3.0",
+    "@angular/core": "^22.3.0",
+    "@angular/material": "^22.3.0"
+  },
+  "peerDependenciesMeta": {
+    "@angular/material": {
+      "optional": true
+    }
+  },
+  "dependencies": {
+    "tslib": "^2.3.0"
+  },
+  "exports": {
+    "./styles": {
+      "sass": "./styles/_index.scss",
+      "default": "./styles/_index.scss"
+    },
+    "./styles/*": {
+      "sass": "./styles/_*.scss",
+      "default": "./styles/_*.scss"
+    }
+  },
+  "sideEffects": false
+}

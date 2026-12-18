@@ -1,0 +1,43 @@
+// List pages: Lessons, Books and the Teacher area Books tab.
+
+// List pages: Lessons, Books (also the Teacher area Books tab).
+.library-page {
+  gap: 0;
+
+  .library-head { display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 20px; }
+  h1 { margin: 0; font-family: var(--font-heading); font-weight: 700; font-size: 48px; letter-spacing: 0.03em; color: var(--ink); }
+  .title-bar { width: 72px; height: 5px; background: var(--gold-deep); border-radius: 3px; margin: 8px 0 12px; }
+  .subtitle { margin: 0; font-size: 18px; line-height: 1.45; color: var(--ink-soft); max-width: 600px; }
+
+  .search {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    width: 340px;
+    max-width: 100%;
+    min-height: 36px;
+    box-sizing: border-box;
+    padding: 0 14px;
+    border: 2px solid var(--gold-deep);
+    border-radius: 999px;
+    background: var(--paper);
+    svg { flex: none; fill: none; stroke: var(--ink-soft); stroke-width: 2; stroke-linecap: round; }
+    input { flex: 1; min-width: 0; border: 0; background: transparent; font: 14px Roboto, system-ui, sans-serif; color: var(--ink); outline: none; }
+    &:focus-within { outline: 3px solid var(--gold); outline-offset: 2px; }
+  }
+
+  .group { margin-top: 36px; }
+  .group + .group { margin-top: 44px; }
+  .group-head { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 14px; margin-bottom: 16px; }
+  h2 { margin: 0; font-family: var(--font-heading); font-weight: 600; font-size: 30px; letter-spacing: 0.03em; }
+  .group-hint { margin: -8px 0 16px; font-size: 16px; line-height: 1.45; color: var(--ink-soft); max-width: 640px; }
+  .no-results { margin-top: 32px; font-size: 18px; }
+
+  @media (max-width: 720px) {
+    h1 { font-size: 38px; }
+    .subtitle { font-size: 16px; }
+    .search { width: 100%; }
+    .group { margin-top: 28px; }
+    h2 { font-size: 26px; }
+  }
+}
