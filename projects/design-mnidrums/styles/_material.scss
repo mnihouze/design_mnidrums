@@ -1,0 +1,25 @@
+// Angular Material theme (violet, light), applied to <html>.
+// Needs @angular/material (optional peer dependency). Taken from the MniDrums core.
+
+@use '@angular/material' as mat;
+
+$app-theme: mat.define-theme((
+  color: (
+    theme-type: light,
+    primary: mat.$violet-palette,
+    tertiary: mat.$violet-palette,
+  ),
+  typography: (
+    brand-family: Roboto,
+  ),
+  density: (
+    scale: 0,
+  ),
+));
+
+html {
+  color-scheme: light dark;
+  @include mat.elevation-classes();
+  @include mat.app-background();
+  @include mat.all-component-themes($app-theme);
+}
