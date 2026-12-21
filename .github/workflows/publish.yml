@@ -46,6 +46,6 @@ jobs:
             exit 1
           fi
       - run: npx ng build design-mnidrums
-      - run: npm publish dist/design-mnidrums
+      - run: npm publish ./dist/design-mnidrums
         env:
           NODE_AUTH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
